@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="packages\EntityFramework.6.5.1\build\EntityFramework.props" Condition="Exists('packages\EntityFramework.6.5.1\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{06FA2F3F-1F09-4EB3-A4F6-CEBE4E733933}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>oto_galeri</RootNamespace>
+    <AssemblyName>oto_galeri</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>packages\EntityFramework.6.5.1\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>packages\EntityFramework.6.5.1\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="anasayfa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="anasayfa.Designer.cs">
+      <DependentUpon>anasayfa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="car\stock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="car\stock.Designer.cs">
+      <DependentUpon>stock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="car\stockappendremove.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="car\stockappendremove.Designer.cs">
+      <DependentUpon>stockappendremove.cs</DependentUpon>
+    </Compile>
+    <Compile Include="car\stocksearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="car\stocksearch.Designer.cs">
+      <DependentUpon>stocksearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Entity\giris.cs" />
+    <Compile Include="Entity\KullaniciBilgisi.cs" />
+    <Compile Include="Entity\stockcar.cs" />
+    <Compile Include="Entity\Context.cs" />
+    <Compile Include="Entity\customer.cs" />
+    <Compile Include="Entity\finance.cs" />
+    <Compile Include="Entity\kullanici.cs" />
+    <Compile Include="Entity\sales.cs" />
+    <Compile Include="Entity\transactions.cs" />
+    <Compile Include="finance\moneyflow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="finance\moneyflow.Designer.cs">
+      <DependentUpon>moneyflow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="finance\viewmoneyflow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="finance\viewmoneyflow.Designer.cs">
+      <DependentUpon>viewmoneyflow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="sell\bill.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="sell\bill.Designer.cs">
+      <DependentUpon>bill.cs</DependentUpon>
+    </Compile>
+    <Compile Include="sell\salesreport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="sell\salesreport.Designer.cs">
+      <DependentUpon>salesreport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Statistics\alltransactions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Statistics\alltransactions.Designer.cs">
+      <DependentUpon>alltransactions.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Statistics\customers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Statistics\customers.Designer.cs">
+      <DependentUpon>customers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="user\loginscreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="user\loginscreen.Designer.cs">
+      <DependentUpon>loginscreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="user\registerscreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="user\registerscreen.Designer.cs">
+      <DependentUpon>registerscreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="user\usersandpermission.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="user\usersandpermission.Designer.cs">
+      <DependentUpon>usersandpermission.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="anasayfa.resx">
+      <DependentUpon>anasayfa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="car\stock.resx">
+      <DependentUpon>stock.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="car\stockappendremove.resx">
+      <DependentUpon>stockappendremove.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="car\stocksearch.resx">
+      <DependentUpon>stocksearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="finance\moneyflow.resx">
+      <DependentUpon>moneyflow.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="finance\viewmoneyflow.resx">
+      <DependentUpon>viewmoneyflow.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="sell\bill.resx">
+      <DependentUpon>bill.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="sell\salesreport.resx">
+      <DependentUpon>salesreport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Statistics\alltransactions.resx">
+      <DependentUpon>alltransactions.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Statistics\customers.resx">
+      <DependentUpon>customers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="user\loginscreen.resx">
+      <DependentUpon>loginscreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="user\registerscreen.resx">
+      <DependentUpon>registerscreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="user\usersandpermission.resx">
+      <DependentUpon>usersandpermission.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Bu proje bu bilgisayarda olmayan NuGet paketlerine başvuru yapıyor. Bunları indirmek için NuGet Paket Geri Yükleme'yi kullanın. Daha fazla bilgi için, bkz. http://go.microsoft.com/fwlink/?LinkID=322105. Eksik dosya: {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\EntityFramework.6.5.1\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', 'packages\EntityFramework.6.5.1\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('packages\EntityFramework.6.5.1\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\EntityFramework.6.5.1\build\EntityFramework.targets'))" />
+  </Target>
+  <Import Project="packages\EntityFramework.6.5.1\build\EntityFramework.targets" Condition="Exists('packages\EntityFramework.6.5.1\build\EntityFramework.targets')" />
+</Project>
