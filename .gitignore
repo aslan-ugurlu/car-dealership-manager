@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+[Bb]in/
+[Oo]bj/
+
+# NuGet (restored automatically by Visual Studio)
+packages/
+
+# Local SQL Server databases
+*.mdf
+*.ldf
+data/
+
+# Old layout leftovers
+Galeri Otomasyonu/

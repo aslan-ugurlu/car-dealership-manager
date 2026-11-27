@@ -54,6 +54,7 @@ namespace oto_galeri
                     baglan.islemler.Add(islemler);
                     baglan.kullanicilar.Add(kullanicii);
                     baglan.SaveChanges();
+                    MessageBox.Show("Kullanıcı kaydedildi.");
                 }
                 else
                 {
